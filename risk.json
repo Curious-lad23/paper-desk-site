@@ -1,0 +1,17 @@
+{
+ "asof": null,
+ "breaker": "normal",
+ "generated_at": "2026-11-29T02:26:23+05:30",
+ "halted": false,
+ "limits": {
+  "daily_loss_limit_pct": 2.0,
+  "drawdown_halve_size_pct": 10.0,
+  "drawdown_stop_pct": 20.0,
+  "max_open_risk_pct": 5.0,
+  "risk_per_trade_pct": 0.5,
+  "weekly_loss_limit_pct": 4.0
+ },
+ "schema_version": 1,
+ "size_multiplier": 1.0,
+ "usage": null
+}

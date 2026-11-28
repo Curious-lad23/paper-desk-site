@@ -1,0 +1,12 @@
+{
+ "asof": null,
+ "generated_at": "2026-11-29T02:26:23+05:30",
+ "schema_version": 1,
+ "summary": {
+  "avg_r": null,
+  "n": 0,
+  "r_per_risk": null,
+  "win_rate_pct": null
+ },
+ "trades": []
+}
