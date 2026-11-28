@@ -4,8 +4,8 @@
  "days_processed": 0,
  "errors": [],
  "expected_data_date": "2026-11-27",
- "generated_at": "2026-11-29T02:26:23+05:30",
- "last_run_at": "2026-11-29T02:26:23+05:30",
+ "generated_at": "2026-11-29T02:34:20+05:30",
+ "last_run_at": "2026-11-29T02:34:20+05:30",
  "schema_version": 1,
- "status": "ok"
+ "status": "not_started"
 }
