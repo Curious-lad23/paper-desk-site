@@ -1,8 +1,8 @@
 {
  "asof": null,
  "breaker": "normal",
- "generated_at": "2026-11-29T03:37:10+05:30",
- "halted": true,
+ "generated_at": "2026-11-29T03:37:52+05:30",
+ "halted": false,
  "limits": {
   "daily_loss_limit_pct": 2.0,
   "drawdown_halve_size_pct": 10.0,
