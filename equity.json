@@ -1,6 +1,13 @@
 {
- "asof": null,
- "generated_at": "2026-11-29T03:37:52+05:30",
- "points": [],
+ "asof": "2026-11-30",
+ "generated_at": "2026-11-30T22:16:21+05:30",
+ "points": [
+  {
+   "date": "2026-11-30",
+   "drawdown_pct": 0.0,
+   "exposure_pct": 0.0,
+   "index": 100.0
+  }
+ ],
  "schema_version": 1
 }

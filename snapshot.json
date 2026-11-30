@@ -1,10 +1,12 @@
 {
- "asof": null,
+ "asof": "2026-11-30",
  "cash_pct": 100.0,
  "exposure_pct": 0.0,
- "generated_at": "2026-11-29T03:37:52+05:30",
+ "generated_at": "2026-11-30T22:16:21+05:30",
  "n_positions": 0,
  "positions": [],
- "quarantined": [],
+ "quarantined": [
+  "VEDL"
+ ],
  "schema_version": 1
 }
