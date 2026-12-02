@@ -1,12 +1,22 @@
 {
- "asof": "2026-12-01",
- "generated_at": "2026-12-02T17:29:54+05:30",
+ "asof": "2026-12-02",
+ "generated_at": "2026-12-02T19:27:43+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": null,
-  "n": 0,
-  "r_per_risk": null,
-  "win_rate_pct": null
+  "avg_r": -0.448,
+  "n": 1,
+  "r_per_risk": -0.448,
+  "win_rate_pct": 0.0
  },
- "trades": []
+ "trades": [
+  {
+   "entry_date": "2026-12-01",
+   "exit_date": "2026-12-02",
+   "exit_reason": "exit",
+   "r_multiple": -0.448,
+   "return_pct": -4.186,
+   "strategy": "meanrev_rsi2",
+   "symbol": "ADANIGREEN"
+  }
+ ]
 }
