@@ -1,10 +1,91 @@
 {
- "asof": "2026-11-30",
- "cash_pct": 100.0,
- "exposure_pct": 0.0,
- "generated_at": "2026-11-30T22:16:21+05:30",
- "n_positions": 0,
- "positions": [],
+ "asof": "2026-12-01",
+ "cash_pct": 11.542,
+ "exposure_pct": 88.458,
+ "generated_at": "2026-12-02T17:29:54+05:30",
+ "n_positions": 10,
+ "positions": [
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 4.839,
+   "strategy": "meanrev_rsi2",
+   "symbol": "ADANIGREEN",
+   "unrealised_r": -0.461,
+   "weight_pct": 5.111
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 7.09,
+   "strategy": "meanrev_rsi2",
+   "symbol": "ADANIPORTS",
+   "unrealised_r": 0.013,
+   "weight_pct": 7.856
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 5.4,
+   "strategy": "meanrev_rsi2",
+   "symbol": "DRREDDY",
+   "unrealised_r": -0.044,
+   "weight_pct": 10.905
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 6.549,
+   "strategy": "trend_donchian",
+   "symbol": "BAJAJHLDNG",
+   "unrealised_r": 0.054,
+   "weight_pct": 7.601
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 6.03,
+   "strategy": "trend_donchian",
+   "symbol": "BOSCHLTD",
+   "unrealised_r": 0.079,
+   "weight_pct": 5.388
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 4.93,
+   "strategy": "trend_donchian",
+   "symbol": "DIVISLAB",
+   "unrealised_r": 0.365,
+   "weight_pct": 9.722
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 3.377,
+   "strategy": "trend_donchian",
+   "symbol": "ETERNAL",
+   "unrealised_r": -0.405,
+   "weight_pct": 8.98
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 7.35,
+   "strategy": "trend_donchian",
+   "symbol": "HAL",
+   "unrealised_r": 0.525,
+   "weight_pct": 10.295
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 3.664,
+   "strategy": "trend_donchian",
+   "symbol": "HDFCBANK",
+   "unrealised_r": -0.064,
+   "weight_pct": 11.389
+  },
+  {
+   "entry_date": "2026-12-01",
+   "stop_distance_pct": 2.057,
+   "strategy": "trend_donchian",
+   "symbol": "ICICIBANK",
+   "unrealised_r": -0.062,
+   "weight_pct": 11.21
+  }
+ ],
  "quarantined": [
   "VEDL"
  ],
