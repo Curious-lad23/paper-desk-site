@@ -1,97 +1,97 @@
 {
- "asof": "2026-12-02",
- "cash_pct": 5.165,
- "exposure_pct": 94.835,
- "generated_at": "2026-12-02T19:27:43+05:30",
+ "asof": "2026-12-03",
+ "cash_pct": 7.955,
+ "exposure_pct": 92.045,
+ "generated_at": "2026-12-03T21:36:10+05:30",
  "n_positions": 11,
  "positions": [
   {
-   "entry_date": "2026-12-01",
-   "stop_distance_pct": 8.867,
-   "strategy": "meanrev_rsi2",
-   "symbol": "ADANIPORTS",
-   "unrealised_r": 0.291,
-   "weight_pct": 8.006
-  },
-  {
    "entry_date": "2026-12-02",
-   "stop_distance_pct": 6.171,
+   "stop_distance_pct": 6.889,
    "strategy": "meanrev_rsi2",
    "symbol": "ADANIPOWER",
-   "unrealised_r": -0.148,
-   "weight_pct": 6.915
+   "unrealised_r": -0.042,
+   "weight_pct": 6.92
+  },
+  {
+   "entry_date": "2026-12-03",
+   "stop_distance_pct": 6.648,
+   "strategy": "meanrev_rsi2",
+   "symbol": "CHOLAFIN",
+   "unrealised_r": -0.059,
+   "weight_pct": 5.118
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 4.535,
+   "stop_distance_pct": 7.198,
    "strategy": "meanrev_rsi2",
    "symbol": "DRREDDY",
-   "unrealised_r": -0.204,
-   "weight_pct": 10.802
+   "unrealised_r": 0.3,
+   "weight_pct": 11.035
   },
   {
    "entry_date": "2026-12-02",
-   "stop_distance_pct": 8.429,
+   "stop_distance_pct": 13.544,
    "strategy": "meanrev_rsi2",
    "symbol": "MAXHEALTH",
-   "unrealised_r": 0.065,
-   "weight_pct": 4.512
+   "unrealised_r": 0.812,
+   "weight_pct": 4.745
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 3.929,
+   "stop_distance_pct": 1.953,
    "strategy": "trend_donchian",
    "symbol": "BAJAJHLDNG",
-   "unrealised_r": -0.385,
-   "weight_pct": 7.391
+   "unrealised_r": -0.7,
+   "weight_pct": 7.192
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 6.047,
+   "stop_distance_pct": 5.352,
    "strategy": "trend_donchian",
    "symbol": "BOSCHLTD",
-   "unrealised_r": 0.083,
-   "weight_pct": 5.387
+   "unrealised_r": -0.049,
+   "weight_pct": 5.311
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 7.343,
+   "stop_distance_pct": 9.031,
    "strategy": "trend_donchian",
    "symbol": "DIVISLAB",
-   "unrealised_r": 0.872,
-   "weight_pct": 9.972
+   "unrealised_r": 1.243,
+   "weight_pct": 10.086
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 3.377,
+   "stop_distance_pct": 3.981,
    "strategy": "trend_donchian",
    "symbol": "ETERNAL",
-   "unrealised_r": -0.405,
-   "weight_pct": 8.977
+   "unrealised_r": -0.294,
+   "weight_pct": 8.971
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 8.199,
+   "stop_distance_pct": 8.367,
    "strategy": "trend_donchian",
    "symbol": "HAL",
-   "unrealised_r": 0.716,
-   "weight_pct": 10.386
+   "unrealised_r": 0.754,
+   "weight_pct": 10.333
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 2.553,
+   "stop_distance_pct": 2.988,
    "strategy": "trend_donchian",
    "symbol": "HDFCBANK",
-   "unrealised_r": -0.324,
-   "weight_pct": 11.255
+   "unrealised_r": -0.223,
+   "weight_pct": 11.227
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 2.294,
+   "stop_distance_pct": 1.878,
    "strategy": "trend_donchian",
    "symbol": "ICICIBANK",
-   "unrealised_r": -0.007,
-   "weight_pct": 11.233
+   "unrealised_r": -0.103,
+   "weight_pct": 11.108
   }
  ],
  "quarantined": [
