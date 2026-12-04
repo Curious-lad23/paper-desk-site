@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-03",
- "generated_at": "2026-12-03T23:47:18+05:30",
+ "asof": "2026-12-04",
+ "generated_at": "2026-12-05T03:11:01+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.068,
-  "n": 2,
-  "r_per_risk": -0.05,
-  "win_rate_pct": 50.0
+  "avg_r": -0.048,
+  "n": 5,
+  "r_per_risk": -0.059,
+  "win_rate_pct": 60.0
  },
  "trades": [
   {
@@ -26,6 +26,33 @@
    "return_pct": 2.186,
    "strategy": "meanrev_rsi2",
    "symbol": "ADANIPORTS"
+  },
+  {
+   "entry_date": "2026-12-01",
+   "exit_date": "2026-12-04",
+   "exit_reason": "exit",
+   "r_multiple": 0.246,
+   "return_pct": 1.383,
+   "strategy": "meanrev_rsi2",
+   "symbol": "DRREDDY"
+  },
+  {
+   "entry_date": "2026-12-02",
+   "exit_date": "2026-12-04",
+   "exit_reason": "exit",
+   "r_multiple": 0.703,
+   "return_pct": 5.596,
+   "strategy": "meanrev_rsi2",
+   "symbol": "MAXHEALTH"
+  },
+  {
+   "entry_date": "2026-12-01",
+   "exit_date": "2026-12-04",
+   "exit_reason": "stop",
+   "r_multiple": -1.052,
+   "return_pct": -6.558,
+   "strategy": "trend_donchian",
+   "symbol": "BAJAJHLDNG"
   }
  ]
 }
