@@ -1,11 +1,11 @@
 {
  "asof": "2026-12-04",
  "data_date": "2026-12-04",
- "days_processed": 1,
+ "days_processed": 0,
  "errors": [],
  "expected_data_date": "2026-12-04",
- "generated_at": "2026-12-05T03:11:01+05:30",
- "last_run_at": "2026-12-05T03:11:01+05:30",
+ "generated_at": "2026-12-05T04:49:40+05:30",
+ "last_run_at": "2026-12-05T04:49:40+05:30",
  "schema_version": 1,
  "status": "ok"
 }
