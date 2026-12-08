@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-04",
- "generated_at": "2026-12-05T04:49:40+05:30",
+ "asof": "2026-12-07",
+ "generated_at": "2026-12-08T08:43:08+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.048,
-  "n": 5,
-  "r_per_risk": -0.059,
-  "win_rate_pct": 60.0
+  "avg_r": -0.098,
+  "n": 6,
+  "r_per_risk": -0.107,
+  "win_rate_pct": 50.0
  },
  "trades": [
   {
@@ -53,6 +53,15 @@
    "return_pct": -6.558,
    "strategy": "trend_donchian",
    "symbol": "BAJAJHLDNG"
+  },
+  {
+   "entry_date": "2026-12-02",
+   "exit_date": "2026-12-07",
+   "exit_reason": "exit",
+   "r_multiple": -0.346,
+   "return_pct": -2.48,
+   "strategy": "meanrev_rsi2",
+   "symbol": "ADANIPOWER"
   }
  ]
 }
