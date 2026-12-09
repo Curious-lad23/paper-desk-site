@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-07",
- "generated_at": "2026-12-08T10:37:38+05:30",
+ "asof": "2026-12-08",
+ "generated_at": "2026-12-09T05:51:35+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.098,
-  "n": 6,
-  "r_per_risk": -0.107,
-  "win_rate_pct": 50.0
+  "avg_r": -0.003,
+  "n": 7,
+  "r_per_risk": -0.011,
+  "win_rate_pct": 57.143
  },
  "trades": [
   {
@@ -62,6 +62,15 @@
    "return_pct": -2.48,
    "strategy": "meanrev_rsi2",
    "symbol": "ADANIPOWER"
+  },
+  {
+   "entry_date": "2026-12-07",
+   "exit_date": "2026-12-08",
+   "exit_reason": "exit",
+   "r_multiple": 0.565,
+   "return_pct": 3.115,
+   "strategy": "meanrev_rsi2",
+   "symbol": "JSWSTEEL"
   }
  ]
 }
