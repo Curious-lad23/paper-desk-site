@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-09",
- "generated_at": "2026-12-10T11:47:50+05:30",
+ "asof": "2026-12-10",
+ "generated_at": "2026-12-11T12:19:53+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.003,
-  "n": 7,
-  "r_per_risk": -0.011,
-  "win_rate_pct": 57.143
+  "avg_r": -0.052,
+  "n": 9,
+  "r_per_risk": -0.046,
+  "win_rate_pct": 44.444
  },
  "trades": [
   {
@@ -71,6 +71,24 @@
    "return_pct": 3.115,
    "strategy": "meanrev_rsi2",
    "symbol": "JSWSTEEL"
+  },
+  {
+   "entry_date": "2026-12-03",
+   "exit_date": "2026-12-10",
+   "exit_reason": "exit",
+   "r_multiple": -0.123,
+   "return_pct": -0.867,
+   "strategy": "meanrev_rsi2",
+   "symbol": "CHOLAFIN"
+  },
+  {
+   "entry_date": "2026-12-07",
+   "exit_date": "2026-12-10",
+   "exit_reason": "exit",
+   "r_multiple": -0.321,
+   "return_pct": -2.033,
+   "strategy": "meanrev_rsi2",
+   "symbol": "SBILIFE"
   }
  ]
 }
