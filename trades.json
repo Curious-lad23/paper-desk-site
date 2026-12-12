@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-10",
- "generated_at": "2026-12-11T13:36:44+05:30",
+ "asof": "2026-12-11",
+ "generated_at": "2026-12-12T12:17:59+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.052,
-  "n": 9,
-  "r_per_risk": -0.046,
-  "win_rate_pct": 44.444
+  "avg_r": -0.065,
+  "n": 12,
+  "r_per_risk": -0.053,
+  "win_rate_pct": 50.0
  },
  "trades": [
   {
@@ -89,6 +89,33 @@
    "return_pct": -2.033,
    "strategy": "meanrev_rsi2",
    "symbol": "SBILIFE"
+  },
+  {
+   "entry_date": "2026-12-08",
+   "exit_date": "2026-12-11",
+   "exit_reason": "exit",
+   "r_multiple": 0.159,
+   "return_pct": 1.581,
+   "strategy": "meanrev_rsi2",
+   "symbol": "BAJAJHLDNG"
+  },
+  {
+   "entry_date": "2026-12-07",
+   "exit_date": "2026-12-11",
+   "exit_reason": "exit",
+   "r_multiple": 0.425,
+   "return_pct": 2.545,
+   "strategy": "meanrev_rsi2",
+   "symbol": "PIDILITIND"
+  },
+  {
+   "entry_date": "2026-12-04",
+   "exit_date": "2026-12-11",
+   "exit_reason": "exit",
+   "r_multiple": -0.904,
+   "return_pct": -4.978,
+   "strategy": "meanrev_rsi2",
+   "symbol": "RELIANCE"
   }
  ]
 }
