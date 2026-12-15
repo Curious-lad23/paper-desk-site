@@ -2,7 +2,7 @@
  "asof": "2026-12-14",
  "cash_pct": 4.52,
  "exposure_pct": 95.48,
- "generated_at": "2026-12-15T16:30:02+05:30",
+ "generated_at": "2026-12-15T18:16:54+05:30",
  "n_positions": 11,
  "positions": [
   {
@@ -94,8 +94,6 @@
    "weight_pct": 11.168
   }
  ],
- "quarantined": [
-  "VEDL"
- ],
+ "quarantined": [],
  "schema_version": 1
 }
