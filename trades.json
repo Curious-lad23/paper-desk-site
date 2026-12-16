@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-14",
- "generated_at": "2026-12-15T18:16:54+05:30",
+ "asof": "2026-12-15",
+ "generated_at": "2026-12-16T12:18:27+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.065,
-  "n": 12,
-  "r_per_risk": -0.053,
-  "win_rate_pct": 50.0
+  "avg_r": -0.01,
+  "n": 14,
+  "r_per_risk": 0.003,
+  "win_rate_pct": 57.143
  },
  "trades": [
   {
@@ -116,6 +116,24 @@
    "return_pct": -4.978,
    "strategy": "meanrev_rsi2",
    "symbol": "RELIANCE"
+  },
+  {
+   "entry_date": "2026-12-14",
+   "exit_date": "2026-12-15",
+   "exit_reason": "exit",
+   "r_multiple": 0.059,
+   "return_pct": 0.434,
+   "strategy": "meanrev_rsi2",
+   "symbol": "SIEMENS"
+  },
+  {
+   "entry_date": "2026-12-09",
+   "exit_date": "2026-12-15",
+   "exit_reason": "exit",
+   "r_multiple": 0.579,
+   "return_pct": 3.228,
+   "strategy": "meanrev_rsi2",
+   "symbol": "TORNTPHARM"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "breaker": "normal",
- "generated_at": "2026-12-15T18:16:54+05:30",
+ "generated_at": "2026-12-16T12:18:27+05:30",
  "halted": false,
  "limits": {
   "daily_loss_limit_pct": 2.0,
@@ -14,9 +14,9 @@
  "schema_version": 1,
  "size_multiplier": 1.0,
  "usage": {
-  "day_change_pct": 0.415,
+  "day_change_pct": 0.01,
   "drawdown_pct": 0.0,
-  "open_risk_pct": 4.368,
-  "week_change_pct": 0.415
+  "open_risk_pct": 3.499,
+  "week_change_pct": 0.426
  }
 }
