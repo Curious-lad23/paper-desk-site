@@ -1,6 +1,6 @@
 {
- "asof": "2026-12-16",
- "generated_at": "2026-12-17T04:36:36+05:30",
+ "asof": "2026-12-17",
+ "generated_at": "2026-12-18T00:10:50+05:30",
  "points": [
   {
    "date": "2026-11-30",
@@ -79,6 +79,12 @@
    "drawdown_pct": -0.734,
    "exposure_pct": 97.193,
    "index": 101.4521
+  },
+  {
+   "date": "2026-12-17",
+   "drawdown_pct": -0.436,
+   "exposure_pct": 90.916,
+   "index": 101.7566
   }
  ],
  "schema_version": 1
