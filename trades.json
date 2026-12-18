@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-17",
- "generated_at": "2026-12-18T02:07:26+05:30",
+ "asof": "2026-12-18",
+ "generated_at": "2026-12-18T23:55:47+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.052,
-  "n": 15,
-  "r_per_risk": -0.041,
-  "win_rate_pct": 53.333
+  "avg_r": -0.035,
+  "n": 16,
+  "r_per_risk": -0.023,
+  "win_rate_pct": 56.25
  },
  "trades": [
   {
@@ -143,6 +143,15 @@
    "return_pct": -4.754,
    "strategy": "meanrev_rsi2",
    "symbol": "INFY"
+  },
+  {
+   "entry_date": "2026-12-14",
+   "exit_date": "2026-12-18",
+   "exit_reason": "exit",
+   "r_multiple": 0.224,
+   "return_pct": 1.329,
+   "strategy": "meanrev_rsi2",
+   "symbol": "DRREDDY"
   }
  ]
 }
