@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-22",
- "generated_at": "2026-12-23T03:02:07+05:30",
+ "asof": "2026-12-23",
+ "generated_at": "2026-12-24T01:13:23+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.038,
-  "n": 17,
-  "r_per_risk": -0.026,
-  "win_rate_pct": 52.941
+  "avg_r": -0.936,
+  "n": 20,
+  "r_per_risk": -0.635,
+  "win_rate_pct": 45.0
  },
  "trades": [
   {
@@ -161,6 +161,33 @@
    "return_pct": -0.608,
    "strategy": "meanrev_rsi2",
    "symbol": "TRENT"
+  },
+  {
+   "entry_date": "2026-12-18",
+   "exit_date": "2026-12-23",
+   "exit_reason": "exit",
+   "r_multiple": -0.556,
+   "return_pct": -3.03,
+   "strategy": "meanrev_rsi2",
+   "symbol": "ASIANPAINT"
+  },
+  {
+   "entry_date": "2026-12-01",
+   "exit_date": "2026-12-23",
+   "exit_reason": "stop",
+   "r_multiple": -16.922,
+   "return_pct": -94.959,
+   "strategy": "trend_donchian",
+   "symbol": "BOSCHLTD"
+  },
+  {
+   "entry_date": "2026-12-01",
+   "exit_date": "2026-12-23",
+   "exit_reason": "stop",
+   "r_multiple": -0.597,
+   "return_pct": -2.639,
+   "strategy": "trend_donchian",
+   "symbol": "ICICIBANK"
   }
  ]
 }
