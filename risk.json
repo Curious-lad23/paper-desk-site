@@ -1,7 +1,7 @@
 {
  "asof": "2026-12-24",
  "breaker": "normal",
- "generated_at": "2026-12-25T01:11:04+05:30",
+ "generated_at": "2026-12-25T02:50:19+05:30",
  "halted": false,
  "limits": {
   "daily_loss_limit_pct": 2.0,

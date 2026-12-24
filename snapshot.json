@@ -2,7 +2,7 @@
  "asof": "2026-12-24",
  "cash_pct": 26.108,
  "exposure_pct": 73.892,
- "generated_at": "2026-12-25T01:11:04+05:30",
+ "generated_at": "2026-12-25T02:50:19+05:30",
  "n_positions": 8,
  "positions": [
   {
@@ -70,9 +70,6 @@
    "weight_pct": 11.817
   }
  ],
- "quarantined": [
-  "BOSCHLTD",
-  "VEDL"
- ],
+ "quarantined": [],
  "schema_version": 1
 }
