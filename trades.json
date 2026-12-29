@@ -1,12 +1,12 @@
 {
- "asof": "2026-12-28",
- "generated_at": "2026-12-29T06:09:05+05:30",
+ "asof": "2026-12-29",
+ "generated_at": "2026-12-30T02:28:26+05:30",
  "schema_version": 1,
  "summary": {
-  "avg_r": -0.902,
-  "n": 21,
-  "r_per_risk": -0.622,
-  "win_rate_pct": 42.857
+  "avg_r": -0.886,
+  "n": 22,
+  "r_per_risk": -0.62,
+  "win_rate_pct": 40.909
  },
  "trades": [
   {
@@ -197,6 +197,15 @@
    "return_pct": -1.332,
    "strategy": "meanrev_rsi2",
    "symbol": "HINDUNILVR"
+  },
+  {
+   "entry_date": "2026-12-11",
+   "exit_date": "2026-12-29",
+   "exit_reason": "exit",
+   "r_multiple": -0.568,
+   "return_pct": -3.194,
+   "strategy": "meanrev_rsi2",
+   "symbol": "ADANIPORTS"
   }
  ]
 }
