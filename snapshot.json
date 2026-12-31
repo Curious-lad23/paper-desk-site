@@ -1,81 +1,81 @@
 {
  "asof": "2026-12-30",
- "cash_pct": 20.233,
- "exposure_pct": 79.767,
- "generated_at": "2026-12-31T03:42:35+05:30",
+ "cash_pct": 21.524,
+ "exposure_pct": 78.476,
+ "generated_at": "2027-01-01T02:12:56+05:30",
  "n_positions": 9,
  "positions": [
   {
    "entry_date": "2026-12-21",
-   "stop_distance_pct": 4.945,
+   "stop_distance_pct": 5.298,
    "strategy": "meanrev_rsi2",
    "symbol": "AXISBANK",
-   "unrealised_r": -0.066,
-   "weight_pct": 9.328
+   "unrealised_r": 0.0,
+   "weight_pct": 9.363
   },
   {
    "entry_date": "2026-12-16",
-   "stop_distance_pct": 2.859,
+   "stop_distance_pct": 6.094,
    "strategy": "meanrev_rsi2",
    "symbol": "GAIL",
-   "unrealised_r": -0.478,
-   "weight_pct": 7.516
+   "unrealised_r": 0.0,
+   "weight_pct": 7.775
   },
   {
    "entry_date": "2026-12-30",
-   "stop_distance_pct": 3.251,
+   "stop_distance_pct": 6.893,
    "strategy": "meanrev_rsi2",
    "symbol": "HAL",
-   "unrealised_r": -0.546,
-   "weight_pct": 6.681
+   "unrealised_r": 0.0,
+   "weight_pct": 6.943
   },
   {
    "entry_date": "2026-12-23",
-   "stop_distance_pct": 4.301,
+   "stop_distance_pct": 5.18,
    "strategy": "meanrev_rsi2",
    "symbol": "INDIGO",
-   "unrealised_r": -0.146,
-   "weight_pct": 3.983
+   "unrealised_r": 0.0,
+   "weight_pct": 4.02
   },
   {
    "entry_date": "2026-12-30",
-   "stop_distance_pct": 4.296,
+   "stop_distance_pct": 4.855,
    "strategy": "meanrev_rsi2",
    "symbol": "LT",
-   "unrealised_r": -0.12,
-   "weight_pct": 11.552
+   "unrealised_r": 0.0,
+   "weight_pct": 11.62
   },
   {
    "entry_date": "2026-12-29",
-   "stop_distance_pct": 6.45,
+   "stop_distance_pct": 6.109,
    "strategy": "meanrev_rsi2",
    "symbol": "ZYDUSLIFE",
-   "unrealised_r": 0.06,
-   "weight_pct": 8.317
+   "unrealised_r": 0.0,
+   "weight_pct": 8.287
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 13.2,
+   "stop_distance_pct": 3.117,
    "strategy": "trend_donchian",
    "symbol": "DIVISLAB",
-   "unrealised_r": 2.221,
-   "weight_pct": 11.281
+   "unrealised_r": 0.0,
+   "weight_pct": 10.107
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 12.701,
+   "stop_distance_pct": 5.549,
    "strategy": "trend_donchian",
    "symbol": "ETERNAL",
-   "unrealised_r": 1.476,
-   "weight_pct": 10.53
+   "unrealised_r": 0.0,
+   "weight_pct": 9.732
   },
   {
    "entry_date": "2026-12-01",
-   "stop_distance_pct": 4.481,
+   "stop_distance_pct": 4.937,
    "strategy": "trend_donchian",
    "symbol": "HAL",
-   "unrealised_r": -0.096,
-   "weight_pct": 10.579
+   "unrealised_r": 0.0,
+   "weight_pct": 10.629
   }
  ],
  "quarantined": [],
